@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: user-service
-          image: fahadkhan2105/grpc-user-service:latest
+          image: fahadkhan2105/grpc-microservices:latest
           ports:
             - containerPort: 50051
