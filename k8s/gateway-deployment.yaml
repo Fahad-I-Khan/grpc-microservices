@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: api-gateway
-          image: fahadkhan2105/grpc-user-service:latest
+          image: fahadkhan2105/grpc-microservices:latest
           ports:
             - containerPort: 8080
           env:
